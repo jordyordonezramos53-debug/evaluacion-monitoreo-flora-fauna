@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="30" viewBox="0 0 624 30" role="img" aria-label="UNFV FIGAE · Ingeniería Ambiental · Semestre 2026-II · Lima, Perú">
+<title>UNFV FIGAE · Ingeniería Ambiental · Semestre 2026-II · Lima, Perú</title>
+<style>
+text{font-family:'Segoe UI',Verdana,Geneva,DejaVu Sans,sans-serif;font-size:12px;letter-spacing:1.4px}
+.ins{opacity:0;animation:aparece .6s ease-out forwards}
+@keyframes aparece{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.ins{opacity:1;animation:none}}
+</style>
+<g class="ins" style="animation-delay:0.00s">
+  <rect x="0.0" y="0" width="117.8" height="30" rx="4" fill="#1d4d3c"/>
+  <path d="M4.0 0 H54.8 V30 H4.0 a4 4 0 0 1 -4 -4 V4 a4 4 0 0 1 4 -4z" fill="#4a5550"/>
+  <text x="27.4" y="19.5" text-anchor="middle" fill="#fff">UNFV</text>
+  <text x="86.3" y="19.5" text-anchor="middle" fill="#fff" font-weight="700">FIGAE</text>
+</g><g class="ins" style="animation-delay:0.12s">
+  <rect x="127.8" y="0" width="199.8" height="30" rx="4" fill="#2f7d5b"/>
+  <path d="M131.8 0 H231.8 V30 H131.8 a4 4 0 0 1 -4 -4 V4 a4 4 0 0 1 4 -4z" fill="#4a5550"/>
+  <text x="179.8" y="19.5" text-anchor="middle" fill="#fff">INGENIERÍA</text>
+  <text x="279.7" y="19.5" text-anchor="middle" fill="#fff" font-weight="700">AMBIENTAL</text>
+</g><g class="ins" style="animation-delay:0.24s">
+  <rect x="337.6" y="0" width="167.0" height="30" rx="4" fill="#f6c445"/>
+  <path d="M341.6 0 H425.2 V30 H341.6 a4 4 0 0 1 -4 -4 V4 a4 4 0 0 1 4 -4z" fill="#14302A"/>
+  <text x="381.4" y="19.5" text-anchor="middle" fill="#fff">SEMESTRE</text>
+  <text x="464.9" y="19.5" text-anchor="middle" fill="#14302A" font-weight="700">2026-II</text>
+</g><g class="ins" style="animation-delay:0.36s">
+  <rect x="514.6" y="0" width="109.6" height="30" rx="4" fill="#14302A"/>
+  <path d="M518.6 0 H569.4 V30 H518.6 a4 4 0 0 1 -4 -4 V4 a4 4 0 0 1 4 -4z" fill="#4a5550"/>
+  <text x="542.0" y="19.5" text-anchor="middle" fill="#fff">LIMA</text>
+  <text x="596.8" y="19.5" text-anchor="middle" fill="#fff" font-weight="700">PERÚ</text>
+</g>
+</svg>
